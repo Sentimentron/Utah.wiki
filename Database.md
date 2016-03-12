@@ -8,6 +8,9 @@ With 3 `test_write.py` and 1 `test_append_speed.py` scripts running, database se
 Per thread, we got an insert rate of 350-500 keywords per second which almost meets the 95% level.
 
 ## Latency estimation
+
+Round-trip time is estimated at around 7ms.
+
 <pre>
 rtownsend@owl:~$ ssh -i Downloads/Experiment.pem ubuntu@54.88.116.151
 ^C
